@@ -1,0 +1,28 @@
+.header{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+hr{
+    height: 5px;
+    background-color: black;
+}
+.bg-gray{
+    background-color: gray;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: white;
+    
+}
+th{
+    background-color: white;
+   font-weight: bold;
+}
+th, td{
+     padding: 12px, 15px;
+    text-align:left;
+    border-bottom: 1px solid #ddd;
+    }
